@@ -23,7 +23,7 @@ What was seen, heard, read (facts, text, context).
 What it means and why it matters.
 
 ## Application
-Concrete action, tied to a workstream. Tie it to your core lens (see CLAUDE.md §7).
+Concrete action, tied to a workstream. Tie it to your core lens (see AGENTS.md §7).
 
 ## Connections
 - [[slug]] — relation — why

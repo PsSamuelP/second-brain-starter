@@ -12,7 +12,7 @@ description: Review a piece of the owner's work (proposal, plan, talk, article, 
    - **Contradicts or drifts from** past conclusions — cite
    - **Forgotten insights** worth adding
    - **Gaps & weak logic** — be direct
-   - **Core lens** — how it scores on the question in CLAUDE.md §7
+   - **Core lens** — how it scores on the question in AGENTS.md §7
    - **Top 3 suggestions**, prioritised
 5. Don't rewrite it. Suggest; the owner decides.
 6. Save any new lesson as a note, log decisions in the overview's decisions log, commit + push.
